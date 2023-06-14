@@ -56,7 +56,7 @@ _Date: 14th June 2023, Wednesday_
 - [ ] Add the development workflow guide. 
 - [ ] Add all of the above actions items as issues on zenhub ;) 
 
-> To be added as issues to ZenHub kanban.
+> Add the above items as issues to ZenHub.
 
 
 ***
