@@ -1,4 +1,4 @@
-## 14 June 2023 (Wednesday)
+## 14th June 2023 (Wednesday)
 
 `Meeting notes`
 
@@ -29,6 +29,8 @@ Date: 14th June 2023, Wednesday
 - Soft release is aimed at the end of July.
 - Use these Wednesday meetings for the overarching discussions, relating to what things have been done, and planning goals ahead. 
 - Double check the OM2 content development on the **hive** website.   
+- Possibly, have sprint meetings weekly to refine and discuss the issues being added to the **hive zenhub**. 
+- Evaluate and brainstorm ways for evaluating and measuring success of the hive page, perhaps gathering user feedback after the soft release, or having a Mentimeter in the workshop for the feedback on new **hive** website. 
 
 
 ***
