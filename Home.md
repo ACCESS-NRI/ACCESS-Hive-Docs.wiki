@@ -1,6 +1,6 @@
 ## Welcome to the `access-hive.github.io` wiki!
 
-<img width="1511" alt="Screenshot 2023-06-14 at 2 34 12 pm" src="https://github.com/ACCESS-Hive/access-hive.github.io/assets/42607679/585ce340-183d-43e9-9d97-eeb0990f428d">
+<img width="1267" alt="Screenshot 2023-06-14 at 2 35 04 pm" src="https://github.com/ACCESS-Hive/access-hive.github.io/assets/42607679/1dfa01b0-1e01-45ba-a132-379b2ba61334">
 
 Contents included in this wiki: 
  - [x] ACCESS Hive docs meeting notes (weekly on Wednesdays)
