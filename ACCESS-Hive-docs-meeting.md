@@ -20,7 +20,15 @@ Date: 14th June 2023, Wednesday
 
 
 `Discussion Notes:`
-- ...
+- Ensure a smooth information flow between the main website and the hive page. 
+- Have minimal duplication and maximal consistency between the two websites.
+- Users should be able to easily go to the **hive** page from the **access-nri** page and vice-versa.
+- Clear navigation of the ACCESS-NRI page. 
+- Document internal development guide for contributing or modifying the access-hive page. 
+- Hard deadline for the legacy release of the hive pages is before the september workshop and few review stages before that deadline. 
+- Soft release is aimed at the end of July.
+- Use these Wednesday meetings for the overarching discussions, relating to what things have been done, and planning goals ahead. 
+- Double check the OM2 content development on the **hive** website.   
 
 
 ***
