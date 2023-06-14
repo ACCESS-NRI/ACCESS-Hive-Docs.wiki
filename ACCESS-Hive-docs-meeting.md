@@ -31,6 +31,14 @@ Date: 14th June 2023, Wednesday
 - Double check the OM2 content development on the **hive** website.   
 - Possibly, have sprint meetings weekly to refine and discuss the issues being added to the **hive zenhub**. 
 - Evaluate and brainstorm ways for evaluating and measuring success of the hive page, perhaps gathering user feedback after the soft release, or having a Mentimeter in the workshop for the feedback on new **hive** website. 
+- Aiming what success factors we will use to measure the UI experience of the hive page by the end of July.
+- Ensure proper acknowledgements are displayed on the hive page (for instance, sources include - CSIRO, COSIMA etc.)
+- Brainstorming ways of how we can best support the needs of advanced user classes on the hive page. 
+- Perhaps, also make it clear for the users to find `how to contribute` guides in case they want to make some suggestions or suggest edits on the hive page. Making videos/gifs for `how to contribute` is one suggestion, so users can visually follow the steps for contributing. 
+- Brainstorm ways for encouraging end-users to raise issues on access-hive GitHub as it is very easy to create issues on GitHub.
+- Have a clear development workflow (ideally well-documented) of what best practices developers should follow to contribute to the hive page. 
+- For creating the zenhub issues within dev team, any suggestions or bugs could be added to the `new` column in the kanban board. 
+- In case, we plan to host sprint meetings in the future, these meetings could then be used to discuss these new issues found.
 
 
 ***
