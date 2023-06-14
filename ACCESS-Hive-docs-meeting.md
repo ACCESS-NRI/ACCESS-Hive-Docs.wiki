@@ -2,7 +2,7 @@
 
 **[[ACCESS Hive docs meeting]]**
 
-* [[Quick start|Getting-started#quick-start]]
+* [[Home|#home]]
 * [[Downloading ACCESS-OM2|Getting-started#downloading-access-om2-and-understanding-the-repository-layout]]
 * [[Building the models|Getting-started#building-the-models]]
 * [[Running a test case|Getting-started#running-a-test-case]]
