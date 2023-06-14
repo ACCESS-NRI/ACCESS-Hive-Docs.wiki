@@ -45,9 +45,18 @@ _Date: 14th June 2023, Wednesday_
 
 
 `Action Items: `
-- [ ] ... 
-- [ ] ... 
-- [ ] ... 
+- [ ] Decide upon the content of OM2 configuration on the hive page. 
+- [ ] All old Hive content to be mapped/migrated across to the new hive page. 
+- [ ] Ensure proper acknowledgements of all information sources, possibly on the hive website and repo READMEs.
+- [ ] Create a `how to contribute` video and add it on the **hive** page as required. 
+- [ ] Update the README of this repository. 
+- [ ] Brainstorm ways of encouraging users to raise issues on the hive page. 
+- [ ] Remove ACCESS-S configuration from the hive page. 
+- [ ] Add the getting started section to the ACCESS-CM2 configuration. 
+- [ ] Add the development workflow guide. 
+- [ ] Add all of the above actions items as issues on zenhub ;) 
+
+> To be added as issues to ZenHub kanban.
 
 
 ***
@@ -57,7 +66,7 @@ _Date: 14th June 2023, Wednesday_
 - Kelsey
 - Romain
 - Heidi
-- Natalia
+- Natalia (attended online)
 - Davide
-- Sven
+- Sven (attended online)
 - Jasmeen
