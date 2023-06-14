@@ -2,7 +2,7 @@
 
 `Meeting notes`
 
-Date: 14th June 2023, Wednesday
+_Date: 14th June 2023, Wednesday_
 
 
 ***
