@@ -1,6 +1,6 @@
 - [2023.06.14 (Wed)]
 
-**[[Getting Started]]**
+**[[ACCESS Hive docs meeting]]**
 
 * [[Quick start|Getting-started#quick-start]]
 * [[Downloading ACCESS-OM2|Getting-started#downloading-access-om2-and-understanding-the-repository-layout]]
