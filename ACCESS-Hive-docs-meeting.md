@@ -38,7 +38,7 @@ _Date: 14th June 2023, Wednesday_
 - Brainstorm ways for encouraging end-users to raise issues on access-hive GitHub as it is very easy to create issues on GitHub.
 - Have a clear development workflow (ideally well-documented) of what best practices developers should follow to contribute to the hive page. 
 - For creating the zenhub issues within dev team, any suggestions or bugs could be added to the `new` column in the kanban board. 
-- In case, we plan to host sprint meetings in the future, these meetings could then be used to discuss these new issues found.
+- In case, we plan to host sprint meetings in the future, these meetings could then be used to discuss these `new` issues found, and whether they could addressed in this sprint (in Ready column) or future sprints (backlog).
 
 
 ***
@@ -54,6 +54,10 @@ _Date: 14th June 2023, Wednesday_
 - [ ] Remove ACCESS-S configuration from the hive page. 
 - [ ] Add the getting started section to the ACCESS-CM2 configuration. 
 - [ ] Add the development workflow guide. 
+- [ ] Brainstorming ways of how we can best support the needs of advanced user classes on the hive page.
+- [ ] Ensure a smooth information flow between the main website and the hive page.
+- [ ]  Clear navigation of the ACCESS-NRI page. 
+
 - [ ] Add all of the above actions items as issues on zenhub ;) 
 
 > Add the above items as issues to ZenHub.
