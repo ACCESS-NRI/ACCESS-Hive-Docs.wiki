@@ -15,7 +15,7 @@ _Date: 14th June 2023, Wednesday_
 
 - Discuss best meeting frequency and do check on our roles in the project (e.g., is there benefit for having a subset meet at regular time do go thru the working issues and use Wednesdays for decisions or blockers? Roles - double check who wants to be involved or responsible for what parts)
 
-> Source: Kelsey (on slack)
+> Source: Kelsey (posted on slack)
 ***
 
 
