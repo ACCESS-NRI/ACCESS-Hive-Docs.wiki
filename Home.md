@@ -1,4 +1,4 @@
 Welcome to the `access-hive.github.io` wiki!
 
-Table of contents: 
- - [ ] Meeting notes 
+Contents included in this wiki: 
+ - [x] Meeting notes 
