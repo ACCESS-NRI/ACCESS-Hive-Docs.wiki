@@ -57,7 +57,7 @@ _Target audience:  ACCESS-Hive dev team_
 - [ ] Add the getting started section to the ACCESS-CM2 configuration. 
 - [ ] Add the development workflow guide. 
 - [ ] Brainstorming ways of how we can best support the needs of advanced user classes on the hive page.
-- [ ] Ensure a smooth information flow between the main website and the hive page.
+- [x] Ensure a smooth information flow between the main website and the hive page.
 - [ ]  Clear navigation of the ACCESS-NRI page. 
 
 - [ ] Add all of the above actions items as issues on zenhub ;) 
