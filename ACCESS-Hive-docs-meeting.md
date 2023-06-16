@@ -56,11 +56,11 @@ _Target audience:  ACCESS-Hive dev team_
 - [x] Remove ACCESS-S configuration from the hive page. 
 - [x] Add the getting started section to the ACCESS-CM2 configuration. 
 - [x] Add the development workflow guide. 
-- [ ] Brainstorming ways of how we can best support the needs of advanced user classes on the hive page.
+- [x] Brainstorming ways of how we can best support the needs of advanced user classes on the hive page.
 - [x] Ensure a smooth information flow between the main website and the hive page.
-- [ ]  Clear navigation of the ACCESS-NRI page. 
+- [x]  Clear navigation of the ACCESS-NRI page. 
 
-- [ ] Add all of the above actions items as issues on zenhub ;) 
+- [x] Add all of the above actions items as issues on zenhub ;) 
 
 > Add the above items as issues to ZenHub.
 
