@@ -51,11 +51,11 @@ _Target audience:  ACCESS-Hive dev team_
 - [x] All old Hive content to be mapped/migrated across to the new hive page. 
 - [x] Ensure proper acknowledgements of all information sources, possibly on the hive website and repo READMEs.
 - [x] Create a `how to contribute` video and add it on the **hive** page as required. 
-- [ ] Update the README of this repository. 
+- [x] Update the README of this repository. 
 - [x] Brainstorm ways of encouraging users to raise issues on the hive page. 
 - [x] Remove ACCESS-S configuration from the hive page. 
 - [x] Add the getting started section to the ACCESS-CM2 configuration. 
-- [ ] Add the development workflow guide. 
+- [x] Add the development workflow guide. 
 - [ ] Brainstorming ways of how we can best support the needs of advanced user classes on the hive page.
 - [x] Ensure a smooth information flow between the main website and the hive page.
 - [ ]  Clear navigation of the ACCESS-NRI page. 
