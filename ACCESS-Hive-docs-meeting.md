@@ -50,7 +50,7 @@ _Target audience:  ACCESS-Hive dev team_
 - [x] Decide upon the content of OM2 configuration on the hive page. 
 - [x] All old Hive content to be mapped/migrated across to the new hive page. 
 - [x] Ensure proper acknowledgements of all information sources, possibly on the hive website and repo READMEs.
-- [ ] Create a `how to contribute` video and add it on the **hive** page as required. 
+- [x] Create a `how to contribute` video and add it on the **hive** page as required. 
 - [ ] Update the README of this repository. 
 - [ ] Brainstorm ways of encouraging users to raise issues on the hive page. 
 - [x] Remove ACCESS-S configuration from the hive page. 
