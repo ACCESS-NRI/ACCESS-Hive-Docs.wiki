@@ -54,7 +54,7 @@ _Target audience:  ACCESS-Hive dev team_
 - [ ] Update the README of this repository. 
 - [x] Brainstorm ways of encouraging users to raise issues on the hive page. 
 - [x] Remove ACCESS-S configuration from the hive page. 
-- [ ] Add the getting started section to the ACCESS-CM2 configuration. 
+- [x] Add the getting started section to the ACCESS-CM2 configuration. 
 - [ ] Add the development workflow guide. 
 - [ ] Brainstorming ways of how we can best support the needs of advanced user classes on the hive page.
 - [x] Ensure a smooth information flow between the main website and the hive page.
