@@ -47,7 +47,7 @@ _Target audience:  ACCESS-Hive dev team_
 
 
 `Action Items: `
-- [ ] Decide upon the content of OM2 configuration on the hive page. 
+- [x] Decide upon the content of OM2 configuration on the hive page. 
 - [ ] All old Hive content to be mapped/migrated across to the new hive page. 
 - [ ] Ensure proper acknowledgements of all information sources, possibly on the hive website and repo READMEs.
 - [ ] Create a `how to contribute` video and add it on the **hive** page as required. 
