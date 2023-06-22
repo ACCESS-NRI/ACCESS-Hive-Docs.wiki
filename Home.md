@@ -1,7 +1,7 @@
 ## Welcome to the `access-hive.github.io` wiki!
 
 **Contents included in this wiki:** 
- - ACCESS Hive docs meeting notes (weekly on Wednesdays)
+ - [x] ACCESS Hive docs meeting notes (weekly on Wednesdays)
 
 **Other Resources**:
 1. ACCESS-Hive development site (used as a staging branch for contributing to Hive) - https://access-hive.org.au/development_site/
