@@ -5,6 +5,14 @@
 
 ### Major Milestones: 
 
+| Date | Description |
+|--------|--------|
+| 21-Jun | New Hive skeleton in place, main website linkages identified/tracked as issues  |
+| Cell | Cell |
+| Cell | Cell |
+| Cell | Cell |
+| Cell | Cell | 
+
 21-Jun: New Hive skeleton in place, main website linkages identified/tracked as issues 
 28-Jun: All or close to all content in place (review in meeting), reviewing any major skeleton changes needed on main website 
 30-Jun: Internal release and review 
