@@ -14,7 +14,6 @@ _Target Audience: ACCESS-Hive dev team_
 - A little discussion of whether we need to have the ACCESS-AM model on the hive as a separate configuration, as it is a subset of ACCESS-CM model. Overall, agreed to include ACCESS-AM as another configuration which is supported by ACCESS.
 - Minimise or avoid duplication of content on the Hive page as much as possible. 
 - Certain models need additional topics covered in the legacy release and it would be great to double check the major sections of where to include this information on the hive page. 
-- 
 
 ***
 
@@ -35,6 +34,7 @@ Title (Run ACCESS-XX)
 - Monitoring runs 
 - Model outputs 
 
+> Source: ACCESS-Hive docs Sharepoint notes
 
 ***
 
