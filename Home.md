@@ -2,6 +2,7 @@
 
 ### Contents included in this wiki
  - [x] ACCESS Hive docs meeting notes (weekly on Wednesdays)
+ - [x] ACCESS Hive - **How to contribute** guide.
 
 ### Major Milestones
 
