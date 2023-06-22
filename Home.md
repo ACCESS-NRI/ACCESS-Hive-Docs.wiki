@@ -1,9 +1,9 @@
 ## Welcome to the `access-hive.github.io` wiki!
 
-### Contents included in this wiki:
+### Contents included in this wiki
  - [x] ACCESS Hive docs meeting notes (weekly on Wednesdays)
 
-### Major Milestones: 
+### Major Milestones
 
 | Date | Description |
 |--------|--------|
@@ -15,7 +15,19 @@
 | 15-Aug | Release, advertise in mid-Aug newsletter and regular channels (social media, Forum?, main website) | 
 | 4-8 Sep | Actively being referenced during the Training and Workshop events  | 
 
-### Other Resources:
+### ACCESS-Hive docs and Legacy Release
+| Topic | Description |
+|--------|--------|
+| Project | New Hive skeleton in place, main website linkages identified/tracked as issues  |
+| Purpose | All or close to all content in place (review in meeting), reviewing any major skeleton changes needed on main website  |
+| Goals | Internal release and review  |
+| Audience | External feedback  |
+| Story | Soft release (major update goes live)  | 
+| Timeframe | Release, advertise in mid-Aug newsletter and regular channels (social media, Forum?, main website) | 
+| Team | Kelsey (lead/PM) <br><br> Romain (MED content and Github management/deployment - Sven is delegate for MED things when Romain absent) <br><br> Heidi (Model Development content – Davide is delegate for Heidi) <br><br> Davide – primary on Hive design/restructure, Model Dev delegate <br><br> Jasmeen – primary on Hive design/restructure, primary note taker 😊  <br><br> Sven – primary on Hive design/restructure, MED delegate  <br><br> Natalia – primary on branding, main website, linkages between websites <br><br> Martin – oversee/technical advice and check point on model development <br><br> Aidan - oversee/technical advice and check point on OM2 content <br><br> Roger - oversee/technical advice and check point on training specifics   | 
+| Meetings | Weekly on Wednesdays at 12:00 (full team). <br> Smaller sprint meetings (Fridays - 14:30)  | 
+
+### Other Resources
 1. ACCESS-Hive development site (used as a staging branch for contributing to Hive) - https://access-hive.org.au/development_site/
 
 2. ACCESS-HIVE docs SharePoint - https://anu365.sharepoint.com/:w:/s/ACCESS-NRI/EawQ3lx_A-5JrJgtGT1CD2gBFU51LnD5w5TiAUfDvU4pkw?e=RdWQ4l
