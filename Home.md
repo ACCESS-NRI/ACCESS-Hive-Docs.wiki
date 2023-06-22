@@ -5,7 +5,7 @@
  - [x] ACCESS Hive - **How to contribute** guide - https://github.com/ACCESS-Hive/access-hive.github.io/wiki/2.-How-to-Contribute.
  - [x] Major release milestones - https://github.com/ACCESS-Hive/access-hive.github.io/wiki#major-milestones.
  - [x] Detailed legacy release description - https://github.com/ACCESS-Hive/access-hive.github.io/wiki#access-hive-docs-and-legacy-release.
- - [x] Other resources and links. 
+ - [x] Other resources and links - https://github.com/ACCESS-Hive/access-hive.github.io/wiki#other-resources. 
 
 ### Major Milestones
 
