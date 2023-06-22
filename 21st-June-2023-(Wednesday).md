@@ -19,7 +19,20 @@ _Target Audience: ACCESS-Hive dev team_
 ***
 
 
-`Action Items:`
+`Legacy Material Outline Format:`
+Title (Run ACCESS-XX) 
+- Expected/learning outcomes (not sure on wording) 
+    - Quick summary of what this guide covers 
+- Requirements 
+    - Link to the Getting Started page (for new users) 
+    - Any other dependencies for running the model 
+        - Model specific requirements 
+        - General/ending reference --> This might link to the Gadi/NCI useful information for example 
+- Where to find the code or configuration 
+- How to run 
+- How to edit a configuration 
+- Monitoring runs 
+- Model outputs 
 
 
 ***
