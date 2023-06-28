@@ -31,7 +31,7 @@
 | Team | - Kelsey (lead/PM) <br> - Romain (MED content and Github management/deployment - Sven is delegate for MED things when Romain absent) <br> - Heidi (Model Development content – Davide is delegate for Heidi) <br> - Davide – primary on Hive design/restructure, Model Dev delegate <br> - Jasmeen – primary on Hive design/restructure, primary note taker 😊  <br> - Sven – primary on Hive design/restructure, MED delegate  <br> - Natalia – primary on branding, main website, linkages between websites <br> - Martin – oversee/technical advice and check point on model development <br> - Aidan - oversee/technical advice and check point on OM2 content <br> - Roger - oversee/technical advice and check point on training specifics   | 
 | Meetings | Weekly on Wednesdays at 12:00 (full team). <br> Smaller sprint meetings (Fridays - 14:30)  | 
 
-> Source: ACCESS-Hive legacy release notes
+> Source: ACCESS-Hive legacy release notes on sharepoint
 
 ### Other Resources
 1. ACCESS-Hive development site (used as a staging branch for contributing to Hive) - https://access-hive.org.au/development_site/
